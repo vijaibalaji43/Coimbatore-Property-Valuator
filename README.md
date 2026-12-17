@@ -6,11 +6,11 @@ An offline-capable mobile application and ML pipeline that evaluates real estate
 
 | 1. Locality & Micro-Market | 2. Property Specs & Area | 3. Soil, Frontage & Price |
 | :---: | :---: | :---: |
-| <img src="ui_1_.jpg" width="230" alt="Locality Selection"> | <img src="ui_2_.jpg" width="230" alt="Property Specifications"> | <img src="ui_3_.jpg" width="230" alt="Soil and Seller Asking Price"> |
+| <img src="ui_1_.jpeg" width="230" alt="Locality Selection"> | <img src="ui_2_.jpeg" width="230" alt="Property Specifications"> | <img src="ui_3_.jpeg" width="230" alt="Soil and Seller Asking Price"> |
 
 | 4. Fair Market Verdict | 5. Pros, Cons & Transit Hubs | 6. Future CAGR Forecast |
 | :---: | :---: | :---: |
-| <img src="ui_4_.jpg" width="230" alt="Valuation Verdict"> | <img src="ui_5_.jpg" width="230" alt="Pros Cons and Connectivity"> | <img src="ui_6_.jpg" width="230" alt="Future Appreciation Forecast"> |
+| <img src="ui_4_.jpeg" width="230" alt="Valuation Verdict"> | <img src="ui_5_.jpeg" width="230" alt="Pros Cons and Connectivity"> | <img src="ui_6_.jpeg" width="230" alt="Future Appreciation Forecast"> |
 
 ## Project Components
 
